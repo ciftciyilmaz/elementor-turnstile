@@ -1,10 +1,14 @@
 <?php
 /**
  * Plugin Name: DITM Elementor Turnstile
+ * Plugin URI: https://github.com/ciftciyilmaz/elementor-turnstile
  * Description: Cloudflare Turnstile custom field for Elementor Pro Forms. No third-party WordPress plugin required.
  * Version: 1.0.1
  * Requires PHP: 7.4
- * Author: Detail IT & Media Solutions
+ * Author: Halil Yılmaz Çiftçi
+ * Author URI: https://yilmazciftci.net
+ * License: GPL-2.0-or-later
+ * License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
  */
 namespace DITM\ElementorTurnstile;
 
