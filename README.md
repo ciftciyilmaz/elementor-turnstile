@@ -86,6 +86,32 @@ Do not commit real API credentials or production configuration. The secret is st
 - [Elementor developer documentation](https://developers.elementor.com/)
 - [WordPress must-use plugins](https://developer.wordpress.org/advanced-administration/plugins/mu-plugins/)
 
+## Author
+
+**Halil Yılmaz Çiftçi**
+
+- Website: [yilmazciftci.net](https://yilmazciftci.net)
+- GitHub: [@ciftciyilmaz](https://github.com/ciftciyilmaz)
+
+## License
+
+Intended license: GNU General Public License v2.0 or later
+(GPL-2.0-or-later).
+
+See the [LICENSE](LICENSE) file.
+
+## Acknowledgements
+
+- Cloudflare Turnstile
+- Elementor
+- WordPress
+
+## Disclaimer
+
+This project is not officially affiliated with Cloudflare,
+Elementor or WordPress.
+
 ## Publication status
 
-Private preparation draft. Public redistribution and licensing are pending confirmation of the applicable rights, including employer authorization and any third-party source material. The initial integration concept was informed by a Turnstile example by @DavePodosyan; attribution alone is not a license to redistribute third-party code. No open-source license is granted by this draft.
+Public redistribution is pending final third-party source
+and licensing review.
