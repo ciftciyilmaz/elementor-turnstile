@@ -1,5 +1,12 @@
 # Cloudflare Turnstile for Elementor Forms
 
+![Version](https://img.shields.io/badge/version-1.0.1-blue)
+![PHP](https://img.shields.io/badge/PHP-7.4%2B-777BB4)
+![WordPress](https://img.shields.io/badge/WordPress-MU%20Plugin-21759B)
+![Elementor](https://img.shields.io/badge/Elementor-Pro-92003B)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-Turnstile-F38020)
+[![PHP Syntax Check](https://github.com/ciftciyilmaz/elementor-turnstile/actions/workflows/php-lint.yml/badge.svg)](https://github.com/ciftciyilmaz/elementor-turnstile/actions/workflows/php-lint.yml)
+
 A lightweight, single-file Cloudflare Turnstile integration for Elementor Pro Forms, installed as a WordPress must-use plugin. No additional third-party WordPress plugin is required.
 
 **Version:** 1.0.1 · **Declared PHP requirement:** 7.4 or later
