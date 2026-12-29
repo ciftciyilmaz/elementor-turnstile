@@ -1,2 +1,63 @@
-# elementor-turnstile
-Lightweight Cloudflare Turnstile integration for Elementor Pro Forms with server-side validation, popup support, and no third-party plugin dependencies.
+# Cloudflare Turnstile for Elementor Forms
+
+A lightweight, single-file Cloudflare Turnstile integration for Elementor Pro Forms, installed as a WordPress must-use plugin. No additional third-party WordPress plugin is required.
+
+**Version:** 1.0.1 · **Declared PHP requirement:** 7.4 or later
+
+## Features
+
+- Dedicated Elementor Pro form field: **Cloudflare Turnstile (DITM)**.
+- WordPress settings page with site key, secret key, additional hostnames and theme options.
+- Server-side Siteverify validation, including hostname and action checks.
+- Protected submissions are rejected when configuration or verification fails.
+- Conditional loading of the Cloudflare API when a protected form is visible.
+- Support designed for dynamic forms, popups, AJAX submissions and token refresh.
+- English, German, Turkish and Spanish frontend messages.
+- No Composer or npm dependencies.
+
+## Requirements
+
+- WordPress with Elementor and Elementor Pro (Forms module).
+- PHP 7.4 or later, as declared by the plugin; test your exact environment before deployment.
+- A Cloudflare Turnstile widget and its corresponding keys.
+- Outbound HTTPS access to `challenges.cloudflare.com` from the WordPress server.
+
+## Installation
+
+1. Create a widget in the [Cloudflare dashboard](https://dash.cloudflare.com/) under Turnstile. Select Managed mode and authorize your site's hostname.
+2. Copy `ditm-elementor-turnstile.php` into `wp-content/mu-plugins/`. Create the directory if it does not exist.
+3. Open **Settings → DITM Turnstile** in WordPress and enter the site key and secret key. Save your changes.
+4. Edit an Elementor Pro form and add exactly one **Cloudflare Turnstile (DITM)** field. Remove the existing reCAPTCHA field when switching protection.
+5. Clear relevant page caches and test the form.
+
+The WordPress home hostname is allowed automatically. Additional hostnames are optional; use one exact hostname per line, without a URL, port or wildcard. Authorize these hostnames in Cloudflare as well.
+
+## Verification and testing
+
+A successful normal submission has been observed in one WordPress/Elementor deployment. PHP syntax has been checked locally. A full compatibility matrix and live negative-path integration tests are still pending. Before rolling out to other sites, test:
+
+- Valid form submission and expected email/webhook actions.
+- Missing, invalid, expired and reused tokens (must be rejected).
+- Missing keys or a failed Siteverify request (must be rejected).
+- Popup reopening, multiple forms, multi-step forms and repeated AJAX submissions.
+- Page caching, script optimization, and consent management configurations.
+
+Only forms explicitly configured with the Turnstile field are protected. Turnstile does not guarantee elimination of all spam.
+
+## Removal / rollback
+
+Restore another form protection mechanism and remove the Turnstile fields from every affected form **before** deleting the MU plugin. Clear caches and retest submissions.
+
+## Security and privacy
+
+Do not commit real API credentials or production configuration. The secret is stored in the WordPress options database and is not echoed back into the settings form. Protect the database and its backups. Review your site's privacy notice for the use of Cloudflare Turnstile.
+
+## Documentation
+
+- [Cloudflare Turnstile](https://developers.cloudflare.com/turnstile/)
+- [Elementor developer documentation](https://developers.elementor.com/)
+- [WordPress must-use plugins](https://developer.wordpress.org/advanced-administration/plugins/mu-plugins/)
+
+## Publication status
+
+Private preparation draft. Public redistribution and licensing are pending confirmation of the applicable rights, including employer authorization and any third-party source material. The initial integration concept was informed by a Turnstile example by @DavePodosyan; attribution alone is not a license to redistribute third-party code. No open-source license is granted by this draft.
