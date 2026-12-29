@@ -100,7 +100,7 @@ Do not commit real API credentials or production configuration. The secret is st
 
 ## License
 
-Intended license: GNU General Public License v2.0 or later
+Licensed under: GNU General Public License v2.0 or later
 (GPL-2.0-or-later).
 
 See the [LICENSE](LICENSE) file.
