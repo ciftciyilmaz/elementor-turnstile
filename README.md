@@ -41,7 +41,9 @@ The WordPress home hostname is allowed automatically. Additional hostnames are o
 
 ## Verification and testing
 
-A successful normal submission has been observed in one WordPress/Elementor deployment. PHP syntax has been checked locally. A full compatibility matrix and live negative-path integration tests are still pending. Before rolling out to other sites, test:
+Live server-side security validation tests have been successfully completed in a WordPress and Elementor Pro environment. Automated PHP syntax checks have passed across PHP 7.4 through 8.5. Full runtime compatibility testing is still pending.
+
+Before deploying to additional websites, verify the following scenarios in your environment:
 
 - Valid form submission and expected email/webhook actions.
 - Missing, invalid, expired and reused tokens (must be rejected).
@@ -54,6 +56,25 @@ Only forms explicitly configured with the Turnstile field are protected. Turnsti
 ## Removal / rollback
 
 Restore another form protection mechanism and remove the Turnstile fields from every affected form **before** deleting the MU plugin. Clear caches and retest submissions.
+
+## Security Testing
+
+The following security scenarios have been successfully tested
+in a live WordPress and Elementor Pro environment.
+
+| Test Case | Expected Result | Status |
+| --- | --- | --- |
+| Valid token | Accepted | PASS |
+| Missing token | Rejected | PASS |
+| Invalid token | Rejected | PASS |
+| Token replay | Rejected | PASS |
+
+All four server-side validation tests passed.
+
+PHP syntax checks also passed across PHP 7.4, 8.0, 8.1,
+8.2, 8.3, 8.4 and 8.5.
+
+These tests do not constitute a comprehensive security audit.
 
 ## Security and privacy
 
