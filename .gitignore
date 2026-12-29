@@ -1,0 +1,30 @@
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+vendor/
+node_modules/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+wp-config.php
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Archives
+*.zip
+*.tar.gz
+
+# Test artifacts
+coverage/
+.phpunit.result.cache
