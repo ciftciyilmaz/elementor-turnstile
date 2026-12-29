@@ -68,6 +68,9 @@ in a live WordPress and Elementor Pro environment.
 | Missing token | Rejected | PASS |
 | Invalid token | Rejected | PASS |
 | Token replay | Rejected | PASS |
+| Popup form submission | Accepted | PASS |
+| Popup reopening | Widget reinitialized | PASS |
+| Token refresh on popup reopening | Successful | PASS |
 
 All four server-side validation tests passed.
 
