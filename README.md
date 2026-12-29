@@ -71,6 +71,7 @@ in a live WordPress and Elementor Pro environment.
 | Popup form submission | Accepted | PASS |
 | Popup reopening | Widget reinitialized | PASS |
 | Token refresh on popup reopening | Successful | PASS |
+| Multiple forms on the same page | Independent verification | PASS |
 
 All four server-side validation tests passed.
 
