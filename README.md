@@ -6,6 +6,7 @@
 ![Elementor](https://img.shields.io/badge/Elementor-Pro-92003B)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-Turnstile-F38020)
 [![PHP Syntax Check](https://github.com/ciftciyilmaz/elementor-turnstile/actions/workflows/php-lint.yml/badge.svg)](https://github.com/ciftciyilmaz/elementor-turnstile/actions/workflows/php-lint.yml)
+[![License: GPL v2+](https://img.shields.io/badge/License-GPL%20v2%2B-blue.svg)](LICENSE)
 
 A lightweight, single-file Cloudflare Turnstile integration for Elementor Pro Forms, installed as a WordPress must-use plugin. No additional third-party WordPress plugin is required.
 
